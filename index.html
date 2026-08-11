@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skills and Brains — Step-by-step video tutorials for Morattu Coder and LeetCode." />
+  <title>Skills and Brains — Student Tutorial Hub</title>
+
+  <!-- =========================
+       FONTS
+  ========================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =========================
+       HEADER / NAVIGATION
+       Edit logo path: assets/logo/skillsandbrains-logo.jpg
+  ========================= -->
+  <header class="site-header" id="home">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="index.html">
+        <img
+          class="nav__logo"
+          src="assets/logo/skillsandbrains-logo.jpg"
+          alt="Skills and Brains logo"
+          width="48"
+          height="48"
+        />
+        <span class="nav__brand-text">
+          Skills and Brains
+          <span>Student Tutorial Hub</span>
+        </span>
+      </a>
+
+      <div class="nav__links">
+        <a class="nav__link is-active" href="index.html">Home</a>
+        <a class="nav__link" href="#tutorials">Tutorials</a>
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#contact">Contact</a>
+      </div>
+
+      <a class="btn btn--primary btn--sm nav__cta" href="#tutorials">Start Learning</a>
+
+      <button
+        class="nav__toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="nav__mobile" id="mobile-menu">
+      <div class="nav__mobile-panel" role="dialog" aria-label="Mobile navigation">
+        <a class="nav__mobile-link" href="index.html">Home</a>
+        <a class="nav__mobile-link" href="#tutorials">Tutorials</a>
+        <a class="nav__mobile-link" href="#about">About</a>
+        <a class="nav__mobile-link" href="#contact">Contact</a>
+        <a class="btn btn--primary" href="#tutorials">Start Learning <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-enter">
+
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow">Student Tutorial Hub</div>
+          <h1 class="hero__title" id="hero-heading">
+            Learn. Practice. <span>Code.</span>
+          </h1>
+          <p class="hero__text">
+            Step-by-step video tutorials to help you get started with Morattu Coder and LeetCode.
+          </p>
+          <div class="hero__actions">
+            <!-- CTA: Morattu Coder -->
+            <a class="btn btn--primary" href="https://morattucoder.com/login">
+              <img
+                class="btn__logo btn__logo--dark"
+                src="assets/logo/morattu-coder-logo.png"
+                alt=""
+                aria-hidden="true"
+                width="22"
+                height="22"
+              />
+               Morattu Coder
+              <span class="arrow">→</span>
+            </a>
+            <!-- CTA: LeetCode -->
+            <!-- <a class="btn btn--secondary" href="leetcode.html">
+              <img
+                class="btn__logo btn__logo--dark"
+                src="assets/logo/leetcode-logo.png"
+                alt=""
+                aria-hidden="true"
+                width="22"
+                height="22"
+              />
+              Learn LeetCode
+              <span class="arrow">→</span>
+            </a> -->
+          </div>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__panel">
+            <div class="hero__panel-top">
+              <span class="hero__dot"></span>
+              <span class="hero__dot"></span>
+              <span class="hero__dot"></span>
+            </div>
+            <pre class="hero__code"><code><span class="c-cm">// Your coding journey starts here</span>
+<span class="c-kw">function</span> <span class="c-fn">startLearning</span>() {
+  <span class="c-kw">const</span> platforms = [
+    <span class="c-str">"Morattu Coder"</span>,
+    <span class="c-str">"LeetCode"</span>
+  ];
+  <span class="c-kw">return</span> platforms.map(watchTutorial);
+}</code></pre>
+          </div>
+
+          <div class="hero__float hero__float--1">
+            <div class="hero__float-icon hero__float-icon--dark">
+              <img src="assets/logo/morattu-coder-logo.png" alt="" width="40" height="40" />
+            </div>
+            <div>
+              <strong>Morattu Coder</strong>
+              <span>Login tutorial ready</span>
+            </div>
+          </div>
+
+          <div class="hero__float hero__float--2">
+            <div class="hero__float-icon hero__float-icon--play">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Watch &amp; follow</strong>
+              <span>Guided video steps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         PLATFORM TUTORIALS
+         Edit card titles, descriptions, and duration text below
+    ========================= -->
+    <section class="section" id="tutorials" aria-labelledby="tutorials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="tutorials-heading">Choose Your Tutorial</h2>
+          <p class="section-subtitle">
+            Follow the guided tutorials and start coding with confidence.
+          </p>
+        </div>
+
+        <div class="platforms__grid">
+
+          <!-- CARD 1 — MORATTU CODER -->
+          <article class="platform-card reveal reveal-delay-1">
+            <div class="platform-card__logo-wrap platform-card__logo-wrap--dark">
+              <img
+                class="platform-card__logo"
+                src="assets/logo/morattu-coder-logo.png"
+                alt="Morattu Coder logo"
+                width="72"
+                height="72"
+              />
+            </div>
+            <div class="platform-card__meta">
+              <span class="platform-card__duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                </svg>
+                Video tutorial
+              </span>
+            </div>
+            <h3 class="platform-card__title">Morattu Coder Tutorial</h3>
+            <p class="platform-card__desc">
+              Learn how to access Morattu Coder, log in to your account, and start solving coding problems.
+            </p>
+            <a class="btn btn--primary" href="morattu-coder.html">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              Watch Tutorial
+              <span class="arrow">→</span>
+            </a>
+          </article>
+
+          <!-- CARD 2 — LEETCODE -->
+          <article class="platform-card reveal reveal-delay-2">
+            <div class="platform-card__logo-wrap platform-card__logo-wrap--dark">
+              <img
+                class="platform-card__logo"
+                src="assets/logo/leetcode-logo.png"
+                alt="LeetCode logo"
+                width="72"
+                height="72"
+              />
+            </div>
+            <div class="platform-card__meta">
+              <span class="platform-card__duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                </svg>
+                Video tutorial
+              </span>
+            </div>
+            <h3 class="platform-card__title">LeetCode Tutorial</h3>
+            <p class="platform-card__desc">
+              Learn how to log in to LeetCode, access coding problems, and start practicing effectively.
+            </p>
+            <a class="btn btn--primary" href="leetcode.html">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              Watch Tutorial
+              <span class="arrow">→</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         HOW IT WORKS
+    ========================= -->
+    <section class="section section--alt" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="how-heading">Start Learning in 3 Simple Steps</h2>
+          <p class="section-subtitle">
+            A clear path from watching a tutorial to writing your first solution.
+          </p>
+        </div>
+
+        <div class="steps__grid">
+          <article class="step-card reveal reveal-delay-1">
+            <div class="step-card__num">STEP 01</div>
+            <div class="step-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+            </div>
+            <h3 class="step-card__title">Choose a Platform</h3>
+            <p class="step-card__text">
+              Pick Morattu Coder or LeetCode based on what you need to learn first.
+            </p>
+          </article>
+
+          <article class="step-card reveal reveal-delay-2">
+            <div class="step-card__num">STEP 02</div>
+            <div class="step-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4V8z" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3 class="step-card__title">Watch the Tutorial</h3>
+            <p class="step-card__text">
+              Follow the video and the step-by-step instructions at your own pace.
+            </p>
+          </article>
+
+          <article class="step-card reveal reveal-delay-3">
+            <div class="step-card__num">STEP 03</div>
+            <div class="step-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+              </svg>
+            </div>
+            <h3 class="step-card__title">Start Coding</h3>
+            <p class="step-card__text">
+              Log in successfully and begin solving problems with confidence.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         WHY THIS HUB / ABOUT
+    ========================= -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="about-heading">Everything You Need to Get Started</h2>
+          <p class="section-subtitle">
+            Built for students who want clear guidance—not guesswork—when using coding platforms.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Easy to Follow</h3>
+              <p class="feature-card__text">Clear instructions designed for students.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Step-by-Step Guidance</h3>
+              <p class="feature-card__text">Follow every important step without confusion.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Learn at Your Own Pace</h3>
+              <p class="feature-card__text">Pause, replay, and practice whenever you want.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-4">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Start Coding Faster</h3>
+              <p class="feature-card__text">Spend less time figuring out the platform and more time solving problems.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-band reveal" style="margin-top: 3.5rem;">
+          <h2>Ready to begin?</h2>
+          <p>Choose a platform tutorial and follow along—you'll be coding in minutes.</p>
+          <a class="btn btn--primary" href="#tutorials">
+            Browse Tutorials <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTACT
+         Edit contact details below
+    ========================= -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-block reveal">
+        <h2 class="section-title" id="contact-heading">Contact</h2>
+        <p class="section-subtitle" style="margin: 0 auto 1.25rem;">
+          Questions about the tutorials? Reach out to the Skills and Brains team.
+        </p>
+        <!-- Update email or contact link as needed -->
+        <p>
+          <a href="mailto:info@skillsandbrains.com">info@skillsandbrains.com</a>
+        </p> 
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img
+            class="footer__logo"
+            src="assets/logo/skillsandbrains-logo.jpg"
+            alt="Skills and Brains"
+            width="120"
+            height="56"
+          />
+          <p class="footer__desc">
+            Empowering students with practical learning and technology skills.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Navigate</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#tutorials">Tutorials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Platforms</h3>
+          <ul class="footer__links">
+            <li><a href="morattu-coder.html">Morattu Coder</a></li>
+            <li><a href="leetcode.html">LeetCode</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Skills and Brains. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
